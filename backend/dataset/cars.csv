@@ -1,0 +1,51 @@
+car_name,brand,price,fuel_type,mileage,engine,transmission,seats,body_type,rating,image_url
+Maruti Swift,Maruti Suzuki,650000,Petrol,23.2,1197,Manual,5,Hatchback,4.2,https://imgd.aeplcdn.com/664x374/n/cw/ec/115777/swift-exterior-right-front-three-quarter-2.jpeg?isig=0&q=75
+Maruti Swift ZXI,Maruti Suzuki,800000,Petrol,23.2,1197,Automatic,5,Hatchback,4.3,https://imgd.aeplcdn.com/664x374/n/cw/ec/115777/swift-exterior-right-front-three-quarter-2.jpeg?isig=0&q=75
+Hyundai i20,Hyundai,750000,Petrol,20.35,1197,Manual,5,Hatchback,4.4,https://imgd.aeplcdn.com/664x374/n/cw/ec/41197/i20-exterior-right-front-three-quarter-3.jpeg?isig=0&q=75
+Hyundai i20 Sportz,Hyundai,900000,Petrol,20.35,1197,Automatic,5,Hatchback,4.5,https://imgd.aeplcdn.com/664x374/n/cw/ec/41197/i20-exterior-right-front-three-quarter-3.jpeg?isig=0&q=75
+Honda City,Honda,1100000,Petrol,17.8,1498,Manual,5,Sedan,4.5,https://imgd.aeplcdn.com/664x374/n/cw/ec/134287/city-exterior-right-front-three-quarter-15.jpeg?isig=0&q=75
+Honda City ZX,Honda,1400000,Petrol,17.8,1498,Automatic,5,Sedan,4.6,https://imgd.aeplcdn.com/664x374/n/cw/ec/134287/city-exterior-right-front-three-quarter-15.jpeg?isig=0&q=75
+Hyundai Creta,Hyundai,1000000,Petrol,14.4,1497,Manual,5,SUV,4.4,https://imgd.aeplcdn.com/664x374/n/cw/ec/106815/creta-exterior-right-front-three-quarter-5.jpeg?isig=0&q=75
+Hyundai Creta SX,Hyundai,1800000,Petrol,14.4,1497,Automatic,5,SUV,4.7,https://imgd.aeplcdn.com/664x374/n/cw/ec/106815/creta-exterior-right-front-three-quarter-5.jpeg?isig=0&q=75
+Kia Seltos,Kia,1050000,Petrol,13.6,1497,Manual,5,SUV,4.5,https://imgd.aeplcdn.com/664x374/n/cw/ec/130591/seltos-exterior-right-front-three-quarter-2.jpeg?isig=0&q=75
+Kia Seltos HTX,Kia,1600000,Diesel,16.5,1493,Automatic,5,SUV,4.6,https://imgd.aeplcdn.com/664x374/n/cw/ec/130591/seltos-exterior-right-front-three-quarter-2.jpeg?isig=0&q=75
+Tata Nexon,Tata,800000,Petrol,17.4,1199,Manual,5,SUV,4.3,https://imgd.aeplcdn.com/664x374/n/cw/ec/141115/nexon-exterior-right-front-three-quarter-3.jpeg?isig=0&q=75
+Tata Nexon EV,Tata,1500000,Electric,0,Electric,Automatic,5,SUV,4.5,https://imgd.aeplcdn.com/664x374/n/cw/ec/141115/nexon-exterior-right-front-three-quarter-3.jpeg?isig=0&q=75
+Maruti Brezza,Maruti Suzuki,850000,Petrol,17.38,1462,Manual,5,SUV,4.3,https://imgd.aeplcdn.com/664x374/n/cw/ec/115765/brezza-exterior-right-front-three-quarter-5.jpeg?isig=0&q=75
+Maruti Brezza ZXI+,Maruti Suzuki,1350000,Petrol,17.38,1462,Automatic,5,SUV,4.4,https://imgd.aeplcdn.com/664x374/n/cw/ec/115765/brezza-exterior-right-front-three-quarter-5.jpeg?isig=0&q=75
+Toyota Fortuner,Toyota,3200000,Diesel,10.02,2755,Automatic,7,SUV,4.6,https://imgd.aeplcdn.com/664x374/n/cw/ec/44709/fortuner-exterior-right-front-three-quarter-3.jpeg?isig=0&q=75
+Toyota Fortuner Legender,Toyota,4500000,Diesel,10.02,2755,Automatic,7,SUV,4.7,https://imgd.aeplcdn.com/664x374/n/cw/ec/44709/fortuner-exterior-right-front-three-quarter-3.jpeg?isig=0&q=75
+MG Hector,MG,1400000,Petrol,13.96,1451,Manual,5,SUV,4.3,https://imgd.aeplcdn.com/664x374/n/cw/ec/10619/hector-exterior-right-front-three-quarter.jpeg?isig=0&q=75
+MG Hector Plus,MG,1700000,Petrol,13.96,1451,Automatic,6,SUV,4.4,https://imgd.aeplcdn.com/664x374/n/cw/ec/10619/hector-exterior-right-front-three-quarter.jpeg?isig=0&q=75
+Honda WR-V,Honda,1000000,Petrol,17.5,1199,Manual,5,SUV,4.2,https://imgd.aeplcdn.com/664x374/n/cw/ec/89583/wr-v-exterior-right-front-three-quarter-6.jpeg?isig=0&q=75
+Volkswagen Virtus,Volkswagen,1100000,Petrol,19.4,999,Manual,5,Sedan,4.3,https://imgd.aeplcdn.com/664x374/n/cw/ec/130677/virtus-exterior-right-front-three-quarter-2.jpeg?isig=0&q=75
+Volkswagen Virtus GT,Volkswagen,1800000,Petrol,17.71,1498,Automatic,5,Sedan,4.6,https://imgd.aeplcdn.com/664x374/n/cw/ec/130677/virtus-exterior-right-front-three-quarter-2.jpeg?isig=0&q=75
+Skoda Slavia,Skoda,1100000,Petrol,19.4,999,Manual,5,Sedan,4.4,https://imgd.aeplcdn.com/664x374/n/cw/ec/131421/slavia-exterior-right-front-three-quarter-3.jpeg?isig=0&q=75
+Skoda Kushaq,Skoda,1100000,Petrol,16.5,999,Manual,5,SUV,4.4,https://imgd.aeplcdn.com/664x374/n/cw/ec/130639/kushaq-exterior-right-front-three-quarter-2.jpeg?isig=0&q=75
+Toyota Innova Crysta,Toyota,1900000,Diesel,11.26,2393,Manual,7,MPV,4.5,https://imgd.aeplcdn.com/664x374/n/cw/ec/45284/innova-crysta-exterior-right-front-three-quarter-3.jpeg?isig=0&q=75
+Maruti Ertiga,Maruti Suzuki,850000,Petrol,20.3,1462,Manual,7,MPV,4.2,https://imgd.aeplcdn.com/664x374/n/cw/ec/108801/ertiga-exterior-right-front-three-quarter-6.jpeg?isig=0&q=75
+Maruti Ertiga ZXI,Maruti Suzuki,1200000,CNG,26.11,1462,Automatic,7,MPV,4.3,https://imgd.aeplcdn.com/664x374/n/cw/ec/108801/ertiga-exterior-right-front-three-quarter-6.jpeg?isig=0&q=75
+Kia Carens,Kia,1000000,Petrol,16.5,1497,Manual,6,MPV,4.4,https://imgd.aeplcdn.com/664x374/n/cw/ec/141223/carens-exterior-right-front-three-quarter-4.jpeg?isig=0&q=75
+Kia Carens Luxury,Kia,1800000,Diesel,18.4,1493,Automatic,7,MPV,4.5,https://imgd.aeplcdn.com/664x374/n/cw/ec/141223/carens-exterior-right-front-three-quarter-4.jpeg?isig=0&q=75
+BMW 3 Series,BMW,4200000,Petrol,15.0,1998,Automatic,5,Sedan,4.7,https://imgd.aeplcdn.com/664x374/n/cw/ec/51435/3-series-exterior-right-front-three-quarter-2.jpeg?isig=0&q=75
+Mercedes C Class,Mercedes-Benz,5500000,Petrol,14.5,1991,Automatic,5,Sedan,4.8,https://imgd.aeplcdn.com/664x374/n/cw/ec/51435/3-series-exterior-right-front-three-quarter-2.jpeg?isig=0&q=75
+Audi Q3,Audi,4400000,Petrol,12.4,1395,Automatic,5,SUV,4.6,https://imgd.aeplcdn.com/664x374/n/cw/ec/51435/3-series-exterior-right-front-three-quarter-2.jpeg?isig=0&q=75
+Tata Harrier,Tata,1500000,Diesel,14.6,1956,Manual,5,SUV,4.4,https://imgd.aeplcdn.com/664x374/n/cw/ec/67683/harrier-exterior-right-front-three-quarter-6.jpeg?isig=0&q=75
+Tata Safari,Tata,1600000,Diesel,14.1,1956,Manual,6,SUV,4.5,https://imgd.aeplcdn.com/664x374/n/cw/ec/67683/harrier-exterior-right-front-three-quarter-6.jpeg?isig=0&q=75
+Mahindra Scorpio N,Mahindra,1300000,Diesel,15.2,2184,Manual,6,SUV,4.5,https://imgd.aeplcdn.com/664x374/n/cw/ec/130273/scorpio-n-exterior-right-front-three-quarter-5.jpeg?isig=0&q=75
+Mahindra XUV700,Mahindra,1400000,Petrol,15.2,1997,Manual,5,SUV,4.6,https://imgd.aeplcdn.com/664x374/n/cw/ec/130273/scorpio-n-exterior-right-front-three-quarter-5.jpeg?isig=0&q=75
+Mahindra XUV700 AX7,Mahindra,2500000,Diesel,16.5,2184,Automatic,7,SUV,4.7,https://imgd.aeplcdn.com/664x374/n/cw/ec/130273/scorpio-n-exterior-right-front-three-quarter-5.jpeg?isig=0&q=75
+Maruti Alto K10,Maruti Suzuki,380000,Petrol,24.9,998,Manual,5,Hatchback,3.9,https://imgd.aeplcdn.com/664x374/n/cw/ec/115777/swift-exterior-right-front-three-quarter-2.jpeg?isig=0&q=75
+Maruti Wagon R,Maruti Suzuki,550000,Petrol,23.56,998,Manual,5,Hatchback,4.1,https://imgd.aeplcdn.com/664x374/n/cw/ec/115777/swift-exterior-right-front-three-quarter-2.jpeg?isig=0&q=75
+Maruti Wagon R CNG,Maruti Suzuki,650000,CNG,33.54,998,Manual,5,Hatchback,4.2,https://imgd.aeplcdn.com/664x374/n/cw/ec/115777/swift-exterior-right-front-three-quarter-2.jpeg?isig=0&q=75
+Tata Tiago,Tata,550000,Petrol,19.8,1199,Manual,5,Hatchback,4.1,https://imgd.aeplcdn.com/664x374/n/cw/ec/115777/swift-exterior-right-front-three-quarter-2.jpeg?isig=0&q=75
+Tata Tiago EV,Tata,900000,Electric,0,Electric,Automatic,5,Hatchback,4.3,https://imgd.aeplcdn.com/664x374/n/cw/ec/115777/swift-exterior-right-front-three-quarter-2.jpeg?isig=0&q=75
+Hyundai Grand i10 Nios,Hyundai,560000,Petrol,20.7,1197,Manual,5,Hatchback,4.1,https://imgd.aeplcdn.com/664x374/n/cw/ec/41197/i20-exterior-right-front-three-quarter-3.jpeg?isig=0&q=75
+Honda Jazz,Honda,800000,Petrol,17.1,1199,Manual,5,Hatchback,4.2,https://imgd.aeplcdn.com/664x374/n/cw/ec/115777/swift-exterior-right-front-three-quarter-2.jpeg?isig=0&q=75
+Skoda Octavia,Skoda,2600000,Petrol,15.5,1984,Automatic,5,Sedan,4.5,https://imgd.aeplcdn.com/664x374/n/cw/ec/131421/slavia-exterior-right-front-three-quarter-3.jpeg?isig=0&q=75
+Toyota Camry,Toyota,4500000,Petrol,19.16,2487,Automatic,5,Sedan,4.7,https://imgd.aeplcdn.com/664x374/n/cw/ec/134287/city-exterior-right-front-three-quarter-15.jpeg?isig=0&q=75
+MG ZS EV,MG,2200000,Electric,0,Electric,Automatic,5,SUV,4.4,https://imgd.aeplcdn.com/664x374/n/cw/ec/130591/seltos-exterior-right-front-three-quarter-2.jpeg?isig=0&q=75
+Hyundai Ioniq 5,Hyundai,4600000,Electric,0,Electric,Automatic,5,SUV,4.6,https://imgd.aeplcdn.com/664x374/n/cw/ec/106815/creta-exterior-right-front-three-quarter-5.jpeg?isig=0&q=75
+Kia EV6,Kia,6000000,Electric,0,Electric,Automatic,5,SUV,4.7,https://imgd.aeplcdn.com/664x374/n/cw/ec/130591/seltos-exterior-right-front-three-quarter-2.jpeg?isig=0&q=75
+Renault Kiger,Renault,600000,Petrol,20.5,999,Manual,5,SUV,4.0,https://imgd.aeplcdn.com/664x374/n/cw/ec/115765/brezza-exterior-right-front-three-quarter-5.jpeg?isig=0&q=75
+Nissan Magnite,Nissan,600000,Petrol,20.01,999,Manual,5,SUV,4.0,https://imgd.aeplcdn.com/664x374/n/cw/ec/115765/brezza-exterior-right-front-three-quarter-5.jpeg?isig=0&q=75
